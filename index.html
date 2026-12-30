@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Holder</title>
+</head>
+<body>
+    <header>
+        <p><strong>Holder</strong></p>
+        <p>Track your spending and see what you have left.</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tracker.html">Tracker</a></li>
+                <li><a href="converter.html">Converter</a></li>
+                <li><a href="about.html">About</a></li>
+        
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Weekly budget</h1>
+        <p id="periodText">30 Dec to 5 Jan, 5 days left</p>
+
+        <div class="cards">
+            <div class="card">
+                <h2>Money left</h2>
+                <p id="moneyLeft">GH¢90</p>
+    
+            </div>
+        
+            <div class="card">
+                <h2>Total spent</h2>
+                <p id="totalSpent">GH¢50</p>
+            </div>
+
+            <div class="card">
+                <h2>Spend per day</h2>
+                <p id="perDay">GH¢18</p>
+            </div>
+        </div>
+        <label for="budgetMeter">Budget used</label>
+        <meter id="budgetMeter" min="0" max="100" value="36"></meter>
+        <p id="meterText">You have used 36% of your budget</p>
+
+        <h2>Latest expenses</h2>
+        <table>
+            <thead>
+                <tr><th>Description</th><th>Amount</th></tr>
+            </thead>
+            <tbody id="latestList">
+                <tr><td>Data bundle</td><td>GH¢30</td></tr>
+                <tr><td>Waakye</td><td>GH¢20</td></tr>
+            </tbody>
+        </table>
+
+        <p><a href="tracker.html">Add an expense</a></p>
+    </main>
+    <footer>
+        <p>Made by Ritchie Addison for CIIS 371</p>
+    </footer>
+
+</body>
+</html>
