@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tracker | Holder</title>
+</head>
+
+<body>
+    <header>
+        <p><strong>Holder</strong></p>
+        <p>Track your spending and see what you have left.</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tracker.html">Tracker</a></li>
+                <li><a href="converter.html">Converter</a></li>
+                <li><a href="about.html">About</a></li>
+
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Tracker</h1>
+
+        <h2>Budget setup</h2>
+        <form>
+            <label for="budgetAmount">Budget amount (GH¢)</label>
+            <input type="number" id="budgetAmount" min="1">
+
+            <label for="periodLength">Period</label>
+            <select id="periodLength">
+                <option value="7">Weekly (7 days)</option>
+                <option value="14">Fortnightly (14 days)</option>
+                <option value="30">Monthly (30 days)</option>
+            </select>
+
+            <button type="button">Save budget</button>
+
+            <label for="extraMoney">Add extra money (GH¢)</label>
+            <input type="number" id="extraMoney" min="1">
+            <button type="button">Add money</button>
+
+            <button type="button">Start new period</button>
+        </form>
+        <p id="budgetMessage"></p>
+        <h2>Add an expense</h2>
+        <form>
+            <label for="description">Description</label>
+            <input type="text" id="description" maxlength="40">
+
+            <label for="amount">Amount (GH¢)</label>
+            <input type="number" id="amount" min="0.01" step="0.01">
+
+            <label for="category">Category</label>
+            <select id="category">
+                <option>Food</option>
+                <option>Transport</option>
+                <option>Data</option>
+                <option>School items</option>
+                <option>Other</option>
+            </select>
+
+            <label for="expenseDate">Date</label>
+            <input type="date" id="expenseDate">
+
+            <button type="button">Add expense</button>
+        </form>
+        <p id="expenseMessage"></p>
+
+        <h2>All expenses</h2>
+        <p id="summaryLine">Spent GH¢50, left GH¢90</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Description</th>
+                    <th>Category</th>
+                    <th>Amount</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="expenseList">
+                <tr>
+                    <td>31 Dec</td>
+                    <td>Data bundle</td>
+                    <td>Data</td>
+                    <td>GH¢30</td>
+                    <td><button type="button">Delete</button></td>
+                </tr>
+                <tr>
+                    <td>30 Dec</td>
+                    <td>Waakye</td>
+                    <td>Food</td>
+                    <td>GH¢20</td>
+                    <td><button type="button">Delete</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+    <footer>
+        <p>Made by Ritchie Addison for CIIS 371</p>
+    </footer>
+
+</body>
+
+</html>
